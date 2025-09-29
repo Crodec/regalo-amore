@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Per Te Amore mio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // seleziona solo elementi visibili (evita script, style ecc.)
+        const elements = document.querySelectorAll(
+          "body *:not(script):not(style)"
+        );
+        elements.forEach((el, index) => {
+          el.classList.add("fade-in");
+          el.style.animationDelay = `${index * 0.2}s`; // ritardo progressivo
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <iframe src="canzone.html" style="display: none" id="musicFrame"></iframe>
+    <h1
+      class="titolo"
+      style="padding: 30px; margin-bottom: 100px; margin-top: 0px"
+    >
+      Allora questi sono per te! <br />
+      Spero ti piaccia! Ti amo!
+    </h1>
+    <div class="icone">
+      <a href="foto.html" class="icon-btn foto"></a>
+      <a href="lettera.html" class="icon-btn lettera"></a>
+      <br />
+      <a href="musica.html" class="icon-btn musica"></a>
+      <a href="Fiore.html" class="icon-btn fiore"></a>
+    </div>
+  </body>
+</html>

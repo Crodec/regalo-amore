@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Per Te Amore mio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // seleziona solo elementi visibili (evita script, style ecc.)
+        const elements = document.querySelectorAll(
+          "body *:not(script):not(style)"
+        );
+        elements.forEach((el, index) => {
+          el.classList.add("fade-in");
+          el.style.animationDelay = `${index * 0.2}s`; // ritardo progressivo
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <iframe src="canzone.html" style="display: none" id="musicFrame"></iframe>
+    <h1
+      class="titolo"
+      style="padding: 30px; margin-bottom: 50px; margin-top: 20px"
+    >
+      Alcune foto di noi!
+    </h1>
+    <div class="fotoGriglia">
+      <img src="foto11.jpeg" alt="Foto 1" class="fotoItem" />
+      <img src="foto8.jpeg" alt="Foto 2" class="fotoItem" />
+      <img src="foto6.jpeg" alt="Foto 3" class="fotoItem" />
+    </div>
+    <a href="CliccaSI.html " class="pulsanteNo" style="margin-top: 50px"
+      >Torna Indietro
+    </a>
+  </body>
+</html>

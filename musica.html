@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Per Te Amore mio</title>
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // seleziona solo elementi visibili (evita script, style ecc.)
+        const elements = document.querySelectorAll(
+          "body *:not(script):not(style)"
+        );
+        elements.forEach((el, index) => {
+          el.classList.add("fade-in");
+          el.style.animationDelay = `${index * 0.2}s`; // ritardo progressivo
+        });
+      });
+    </script>
+  </head>
+  <body>
+    <h1 class="titolo" style="margin-bottom: 550px">
+      Ti dedico questa canzone!
+    </h1>
+    <div class="video">
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/FSea1YPxK1c?si=N4lo15r5Py8tV4h0"
+        title="YouTube video player"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <a href="CliccaSI.html " class="pulsanteNo" style="margin-bottom: 20px"
+      >Torna Indietro
+    </a>
+  </body>
+</html>

@@ -1,0 +1,167 @@
+body {
+  background-image: url("rapunzel3.jpg"); /* Percorso dell'immagine di sfondo */
+  background-size: cover; /* Adatta l'immagine a tutto lo schermo */
+  background-position: auto; /* Centra l'immagine */
+  background-repeat: no-repeat; /* Evita che si ripeta */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh; /* altezza pari all'altezza della finestra */
+  margin: 0; /* rimuove margini predefiniti del browser */
+  flex-direction: column;
+  font-family: "sacramento", cursive;
+}
+
+.fade-in {
+  opacity: 0; /* inizia invisibile */
+  transform: translateY(20px); /* leggero spostamento verso il basso */
+  animation: fadeIn 1s forwards; /* dura 1,5 secondi e resta nello stato finale */
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fotoGriglia {
+  margin-bottom: 200px;
+  display: grid;
+  grid-template-columns: repeat(3, auto); /* 3 immagini per riga */
+  gap: 50px; /* spazio tra le foto */
+  justify-content: start; /* allinea la griglia a sinistra */
+  margin: 0; /* nessun centramento */
+  padding-left: 20px; /* spazio dal bordo sinistro */
+}
+
+.fotoItem {
+  width: 250px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.fotoItem:hover {
+  scale: 1.25;
+}
+
+.icone {
+  display: flex;
+  flex-wrap: wrap; /* permette ai pulsanti di andare su più righe */
+  justify-content: center; /* centra i pulsanti orizzontalmente */
+  gap: 20px;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.icon-btn {
+  width: 150px;
+  height: 150px;
+  display: block;
+  background-size: cover;
+  background-position: center;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 15px;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+.icon-btn:active {
+  transform: scale(0.95);
+  transition: transform 0.1s ease;
+}
+
+.foto {
+  background-image: url("Icona-immagine.jpg");
+}
+.lettera {
+  background-image: url("pink-letter-painted-free-png.webp");
+}
+.musica {
+  background-image: url("spotifyrosa.jpg");
+}
+.fiore {
+  background-image: url("fiore.icona.jpg");
+}
+.lettera-rapunzel {
+  position: absolute;
+  height: 500px;
+  width: auto;
+  border-radius: 15px;
+}
+.lettera-rapunzel:hover {
+  scale: 1.5;
+}
+
+.Gif {
+  scale: 0.5;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  border-radius: 20px;
+}
+.titolo {
+  font-family: "sacramento", cursive;
+  font-weight: bold;
+  margin-bottom: 220px;
+  background-color: #ffe6f0;
+  border-radius: 15px;
+  width: 600px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(200, 160, 200, 0.3);
+}
+.video {
+  position: absolute;
+  margin-bottom: 150px;
+}
+
+.pulsanti {
+  display: flex;
+  align-items: center;
+  margin-bottom: 90px;
+  gap: 40px;
+}
+
+.pulsanteSi,
+.pulsanteNo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #c8a2c8, #f3c4fc);
+  border-radius: 15px;
+  border-width: 10px;
+  padding: 20px 40px;
+  font-size: 50px;
+  border: 2px solid #f3c4fc;
+  max-width: 600px;
+  height: 80px;
+  color: #6a0dad;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(218, 160, 218, 0.3);
+  transition: all 0.5s ease;
+}
+
+.pulsanteSi:hover,
+.pulsanteNo:hover {
+  background: linear-gradient(135deg, #f3c4fc, #ffe6f0);
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(200, 160, 200, 0.4);
+}
+
+.pulsanteSi:active,
+.pulsanteNo:active {
+  transform: scale(0.95);
+  transition: all 0.1s ease;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
